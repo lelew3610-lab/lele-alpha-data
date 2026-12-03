@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 10:58:24",
+  "generated_at": "2026-12-03 11:01:04",
   "schema_version": 2,
   "consumption_mode": "realtime",
   "realtime_signal_allowed": true,
@@ -17,17 +17,17 @@
       "consumption_mode": "realtime",
       "realtime_signal_allowed": true,
       "name": "天孚通信",
-      "price": 157.02,
-      "time": "2026-12-03 10:58:04",
+      "price": 157.32,
+      "time": "2026-12-03 11:00:47",
       "formal": {
         "segment_direction": "down",
         "confidence": 42,
-        "center_distance_pct": 0.02,
+        "center_distance_pct": 0.18,
         "center_is_remote": false
       },
       "tactical": {
-        "bias": "向上",
-        "confidence": 68
+        "bias": "向下",
+        "confidence": 37
       },
       "momentum": {
         "confidence": 37,
@@ -41,30 +41,32 @@
       "data_quality": {
         "valid": true,
         "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
+        "m1_last": "2026-12-03 11:00",
         "m1_source": "tdx2026",
         "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
+        "m5_last": "2026-12-03 11:00",
         "m5_source": "tdx2026",
         "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
+        "m15_last": "2026-12-03 11:00",
         "m15_source": "tdx2026",
         "errors": []
       },
       "decision": {
-        "grade": "🔴 暂不参与",
+        "grade": "🔴 放弃/等待",
         "trade_type": "不参与",
-        "composite": 52,
+        "composite": 38,
         "warnings": [
           "最近正式线段仍向下，当前首先按反弹/修复机会处理"
         ],
-        "veto": []
+        "veto": [
+          "1m与5m同时向下"
+        ]
       },
       "levels": {
-        "trigger1": 157.14,
-        "trigger2": 157.2,
-        "support1": 156.84,
-        "support2": 156.71
+        "trigger1": 157.67,
+        "trigger2": 157.7,
+        "support1": 157.0,
+        "support2": 156.84
       },
       "final_bar": false
     },
@@ -73,12 +75,12 @@
       "consumption_mode": "realtime",
       "realtime_signal_allowed": true,
       "name": "湖南黄金",
-      "price": 17.99,
-      "time": "2026-12-03 10:58:06",
+      "price": 18.0,
+      "time": "2026-12-03 11:00:48",
       "formal": {
         "segment_direction": "down",
         "confidence": 42,
-        "center_distance_pct": 3.3,
+        "center_distance_pct": 3.36,
         "center_is_remote": false
       },
       "tactical": {
@@ -86,39 +88,39 @@
         "confidence": 68
       },
       "momentum": {
-        "confidence": 48,
+        "confidence": 53,
         "m5_state": "空头",
         "m5_signal": "无新交叉",
         "m5_momentum": "绿柱减弱",
         "m15_state": "多头",
         "m15_signal": "无新交叉",
-        "m15_momentum": "红柱减弱"
+        "m15_momentum": "红柱增强"
       },
       "data_quality": {
         "valid": true,
         "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
+        "m1_last": "2026-12-03 11:00",
         "m1_source": "tdx2026",
         "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
+        "m5_last": "2026-12-03 11:00",
         "m5_source": "tdx2026",
         "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
+        "m15_last": "2026-12-03 11:00",
         "m15_source": "tdx2026",
         "errors": []
       },
       "decision": {
-        "grade": "🔴 暂不参与",
-        "trade_type": "不参与",
-        "composite": 56,
+        "grade": "🟡 观察",
+        "trade_type": "观察",
+        "composite": 58,
         "warnings": [
           "最近正式线段仍向下，当前首先按反弹/修复机会处理"
         ],
         "veto": []
       },
       "levels": {
-        "trigger1": 18.0,
-        "trigger2": 18.07,
+        "trigger1": 18.07,
+        "trigger2": 18.12,
         "support1": 17.96,
         "support2": 17.86
       },
@@ -129,12 +131,12 @@
       "consumption_mode": "realtime",
       "realtime_signal_allowed": true,
       "name": "北方华创",
-      "price": 556.77,
-      "time": "2026-12-03 10:58:07",
+      "price": 556.04,
+      "time": "2026-12-03 11:00:50",
       "formal": {
-        "segment_direction": "down",
-        "confidence": 42,
-        "center_distance_pct": null,
+        "segment_direction": "up",
+        "confidence": 58,
+        "center_distance_pct": 1.72,
         "center_is_remote": false
       },
       "tactical": {
@@ -142,41 +144,39 @@
         "confidence": 68
       },
       "momentum": {
-        "confidence": 58,
+        "confidence": 61,
         "m5_state": "多头",
         "m5_signal": "无新交叉",
-        "m5_momentum": "红柱增强",
+        "m5_momentum": "红柱减弱",
         "m15_state": "空头",
         "m15_signal": "无新交叉",
-        "m15_momentum": "绿柱增强"
+        "m15_momentum": "绿柱减弱"
       },
       "data_quality": {
         "valid": true,
         "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
+        "m1_last": "2026-12-03 11:00",
         "m1_source": "tdx2026",
         "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
+        "m5_last": "2026-12-03 11:00",
         "m5_source": "tdx2026",
         "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
+        "m15_last": "2026-12-03 11:00",
         "m15_source": "tdx2026",
         "errors": []
       },
       "decision": {
         "grade": "🟡 观察",
         "trade_type": "观察",
-        "composite": 60,
-        "warnings": [
-          "最近正式线段仍向下，当前首先按反弹/修复机会处理"
-        ],
+        "composite": 64,
+        "warnings": [],
         "veto": []
       },
       "levels": {
         "trigger1": 557.63,
         "trigger2": 557.96,
-        "support1": 556.3,
-        "support2": 554.4
+        "support1": 554.4,
+        "support2": 553.08
       },
       "final_bar": false
     },
@@ -185,12 +185,12 @@
       "consumption_mode": "realtime",
       "realtime_signal_allowed": true,
       "name": "鼎龙股份",
-      "price": 69.4,
-      "time": "2026-12-03 10:58:11",
+      "price": 69.28,
+      "time": "2026-12-03 11:00:51",
       "formal": {
         "segment_direction": "up",
         "confidence": 58,
-        "center_distance_pct": 18.75,
+        "center_distance_pct": 18.55,
         "center_is_remote": true
       },
       "tactical": {
@@ -198,35 +198,37 @@
         "confidence": 37
       },
       "momentum": {
-        "confidence": 87,
-        "m5_state": "多头",
-        "m5_signal": "无新交叉",
-        "m5_momentum": "红柱减弱",
+        "confidence": 29,
+        "m5_state": "空头",
+        "m5_signal": "死叉",
+        "m5_momentum": "绿柱增强",
         "m15_state": "多头",
         "m15_signal": "无新交叉",
-        "m15_momentum": "红柱增强"
+        "m15_momentum": "红柱减弱"
       },
       "data_quality": {
         "valid": true,
         "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
+        "m1_last": "2026-12-03 11:00",
         "m1_source": "tdx2026",
         "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
+        "m5_last": "2026-12-03 11:00",
         "m5_source": "tdx2026",
         "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
+        "m15_last": "2026-12-03 11:00",
         "m15_source": "tdx2026",
         "errors": []
       },
       "decision": {
-        "grade": "🔴 暂不参与",
+        "grade": "🔴 放弃/等待",
         "trade_type": "不参与",
-        "composite": 60,
+        "composite": 37,
         "warnings": [
           "最近正式中枢距现价较远，不拿历史中枢直接压低短线评分"
         ],
-        "veto": []
+        "veto": [
+          "1m与5m同时向下"
+        ]
       },
       "levels": {
         "trigger1": 70.0,
@@ -241,12 +243,12 @@
       "consumption_mode": "realtime",
       "realtime_signal_allowed": true,
       "name": "强一股份",
-      "price": 308.34,
-      "time": "2026-12-03 10:58:12",
+      "price": 308.99,
+      "time": "2026-12-03 11:00:53",
       "formal": {
         "segment_direction": "up",
         "confidence": 58,
-        "center_distance_pct": 0.2,
+        "center_distance_pct": 0.41,
         "center_is_remote": false
       },
       "tactical": {
@@ -265,13 +267,13 @@
       "data_quality": {
         "valid": true,
         "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
+        "m1_last": "2026-12-03 11:00",
         "m1_source": "tdx2026",
         "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
+        "m5_last": "2026-12-03 11:00",
         "m5_source": "tdx2026",
         "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
+        "m15_last": "2026-12-03 11:00",
         "m15_source": "tdx2026",
         "errors": []
       },
@@ -285,8 +287,8 @@
         ]
       },
       "levels": {
-        "trigger1": 308.83,
-        "trigger2": 312.98,
+        "trigger1": 312.98,
+        "trigger2": 313.5,
         "support1": 307.15,
         "support2": 306.0
       },
@@ -297,17 +299,17 @@
       "consumption_mode": "realtime",
       "realtime_signal_allowed": true,
       "name": "华工科技",
-      "price": 79.15,
-      "time": "2026-12-03 10:58:14",
+      "price": 79.28,
+      "time": "2026-12-03 11:00:54",
       "formal": {
         "segment_direction": "up",
         "confidence": 58,
-        "center_distance_pct": 28.28,
+        "center_distance_pct": 28.49,
         "center_is_remote": true
       },
       "tactical": {
-        "bias": "向上",
-        "confidence": 68
+        "bias": "向下",
+        "confidence": 37
       },
       "momentum": {
         "confidence": 8,
@@ -321,32 +323,33 @@
       "data_quality": {
         "valid": true,
         "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
+        "m1_last": "2026-12-03 11:00",
         "m1_source": "tdx2026",
         "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
+        "m5_last": "2026-12-03 11:00",
         "m5_source": "tdx2026",
         "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
+        "m15_last": "2026-12-03 11:00",
         "m15_source": "tdx2026",
         "errors": []
       },
       "decision": {
         "grade": "🔴 放弃/等待",
         "trade_type": "不参与",
-        "composite": 42,
+        "composite": 29,
         "warnings": [
           "最近正式中枢距现价较远，不拿历史中枢直接压低短线评分"
         ],
         "veto": [
+          "1m与5m同时向下",
           "5m/15m双空"
         ]
       },
       "levels": {
         "trigger1": 80.1,
         "trigger2": 81.25,
-        "support1": 76.1,
-        "support2": 75.34
+        "support1": 79.1,
+        "support2": 76.1
       },
       "final_bar": false
     },
@@ -355,12 +358,12 @@
       "consumption_mode": "realtime",
       "realtime_signal_allowed": true,
       "name": "香农芯创",
-      "price": 98.1,
-      "time": "2026-12-03 10:58:15",
+      "price": 98.06,
+      "time": "2026-12-03 11:00:56",
       "formal": {
         "segment_direction": "up",
         "confidence": 58,
-        "center_distance_pct": 20.17,
+        "center_distance_pct": 20.12,
         "center_is_remote": true
       },
       "tactical": {
@@ -379,13 +382,13 @@
       "data_quality": {
         "valid": true,
         "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
+        "m1_last": "2026-12-03 11:00",
         "m1_source": "tdx2026",
         "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
+        "m5_last": "2026-12-03 11:00",
         "m5_source": "tdx2026",
         "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
+        "m15_last": "2026-12-03 11:00",
         "m15_source": "tdx2026",
         "errors": []
       },
@@ -412,121 +415,11 @@
       "realtime_signal_allowed": true,
       "name": "海光信息",
       "price": 203.3,
-      "time": "2026-12-03 10:58:17",
+      "time": "2026-12-03 11:00:57",
       "formal": {
         "segment_direction": "up",
         "confidence": 58,
         "center_distance_pct": 1.09,
-        "center_is_remote": false
-      },
-      "tactical": {
-        "bias": "向上",
-        "confidence": 68
-      },
-      "momentum": {
-        "confidence": 58,
-        "m5_state": "多头",
-        "m5_signal": "无新交叉",
-        "m5_momentum": "红柱增强",
-        "m15_state": "空头",
-        "m15_signal": "无新交叉",
-        "m15_momentum": "绿柱增强"
-      },
-      "data_quality": {
-        "valid": true,
-        "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
-        "m1_source": "tdx2026",
-        "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
-        "m5_source": "tdx2026",
-        "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
-        "m15_source": "tdx2026",
-        "errors": []
-      },
-      "decision": {
-        "grade": "🟡 观察",
-        "trade_type": "观察",
-        "composite": 62,
-        "warnings": [],
-        "veto": []
-      },
-      "levels": {
-        "trigger1": 203.83,
-        "trigger2": 204.39,
-        "support1": 202.1,
-        "support2": 202.0
-      },
-      "final_bar": false
-    },
-    {
-      "code": "688820",
-      "consumption_mode": "realtime",
-      "realtime_signal_allowed": true,
-      "name": "盛合晶微",
-      "price": 152.17,
-      "time": "2026-12-03 10:58:18",
-      "formal": {
-        "segment_direction": "up",
-        "confidence": 58,
-        "center_distance_pct": 2.44,
-        "center_is_remote": false
-      },
-      "tactical": {
-        "bias": "向上",
-        "confidence": 68
-      },
-      "momentum": {
-        "confidence": 27,
-        "m5_state": "空头",
-        "m5_signal": "无新交叉",
-        "m5_momentum": "绿柱减弱",
-        "m15_state": "空头",
-        "m15_signal": "无新交叉",
-        "m15_momentum": "绿柱减弱"
-      },
-      "data_quality": {
-        "valid": true,
-        "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
-        "m1_source": "tdx2026",
-        "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
-        "m5_source": "tdx2026",
-        "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
-        "m15_source": "tdx2026",
-        "errors": []
-      },
-      "decision": {
-        "grade": "🔴 放弃/等待",
-        "trade_type": "不参与",
-        "composite": 50,
-        "warnings": [],
-        "veto": [
-          "5m/15m双空"
-        ]
-      },
-      "levels": {
-        "trigger1": 152.23,
-        "trigger2": 152.5,
-        "support1": 152.1,
-        "support2": 152.0
-      },
-      "final_bar": false
-    },
-    {
-      "code": "601233",
-      "consumption_mode": "realtime",
-      "realtime_signal_allowed": true,
-      "name": "桐昆股份",
-      "price": 18.88,
-      "time": "2026-12-03 10:58:20",
-      "formal": {
-        "segment_direction": "down",
-        "confidence": 42,
-        "center_distance_pct": 3.06,
         "center_is_remote": false
       },
       "tactical": {
@@ -545,20 +438,130 @@
       "data_quality": {
         "valid": true,
         "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
+        "m1_last": "2026-12-03 11:00",
         "m1_source": "tdx2026",
         "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
+        "m5_last": "2026-12-03 11:00",
         "m5_source": "tdx2026",
         "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
+        "m15_last": "2026-12-03 11:00",
         "m15_source": "tdx2026",
         "errors": []
       },
       "decision": {
         "grade": "🟡→🟢 等确认的短线候选",
         "trade_type": "等待确认",
-        "composite": 63,
+        "composite": 66,
+        "warnings": [],
+        "veto": []
+      },
+      "levels": {
+        "trigger1": 203.83,
+        "trigger2": 204.39,
+        "support1": 202.1,
+        "support2": 202.0
+      },
+      "final_bar": false
+    },
+    {
+      "code": "688820",
+      "consumption_mode": "realtime",
+      "realtime_signal_allowed": true,
+      "name": "盛合晶微",
+      "price": 151.87,
+      "time": "2026-12-03 11:00:59",
+      "formal": {
+        "segment_direction": "up",
+        "confidence": 58,
+        "center_distance_pct": 2.24,
+        "center_is_remote": false
+      },
+      "tactical": {
+        "bias": "向上",
+        "confidence": 68
+      },
+      "momentum": {
+        "confidence": 8,
+        "m5_state": "空头",
+        "m5_signal": "无新交叉",
+        "m5_momentum": "绿柱增强",
+        "m15_state": "空头",
+        "m15_signal": "无新交叉",
+        "m15_momentum": "绿柱增强"
+      },
+      "data_quality": {
+        "valid": true,
+        "m1_count": 2399,
+        "m1_last": "2026-12-03 11:00",
+        "m1_source": "tdx2026",
+        "m5_count": 799,
+        "m5_last": "2026-12-03 11:00",
+        "m5_source": "tdx2026",
+        "m15_count": 799,
+        "m15_last": "2026-12-03 11:00",
+        "m15_source": "tdx2026",
+        "errors": []
+      },
+      "decision": {
+        "grade": "🔴 放弃/等待",
+        "trade_type": "不参与",
+        "composite": 42,
+        "warnings": [],
+        "veto": [
+          "5m/15m双空"
+        ]
+      },
+      "levels": {
+        "trigger1": 152.23,
+        "trigger2": 152.5,
+        "support1": 150.69,
+        "support2": 150.62
+      },
+      "final_bar": false
+    },
+    {
+      "code": "601233",
+      "consumption_mode": "realtime",
+      "realtime_signal_allowed": true,
+      "name": "桐昆股份",
+      "price": 18.89,
+      "time": "2026-12-03 11:01:01",
+      "formal": {
+        "segment_direction": "down",
+        "confidence": 42,
+        "center_distance_pct": 3.0,
+        "center_is_remote": false
+      },
+      "tactical": {
+        "bias": "向上",
+        "confidence": 68
+      },
+      "momentum": {
+        "confidence": 92,
+        "m5_state": "多头",
+        "m5_signal": "无新交叉",
+        "m5_momentum": "红柱增强",
+        "m15_state": "多头",
+        "m15_signal": "金叉",
+        "m15_momentum": "红柱增强"
+      },
+      "data_quality": {
+        "valid": true,
+        "m1_count": 2399,
+        "m1_last": "2026-12-03 11:00",
+        "m1_source": "tdx2026",
+        "m5_count": 799,
+        "m5_last": "2026-12-03 11:00",
+        "m5_source": "tdx2026",
+        "m15_count": 799,
+        "m15_last": "2026-12-03 11:00",
+        "m15_source": "tdx2026",
+        "errors": []
+      },
+      "decision": {
+        "grade": "🟢 强动量反弹候选",
+        "trade_type": "反弹/修复机会",
+        "composite": 74,
         "warnings": [
           "最近正式线段仍向下，当前首先按反弹/修复机会处理"
         ],
@@ -567,8 +570,8 @@
       "levels": {
         "trigger1": 18.9,
         "trigger2": 18.95,
-        "support1": 18.87,
-        "support2": 18.85
+        "support1": 18.88,
+        "support2": 18.87
       },
       "final_bar": false
     },
@@ -577,52 +580,54 @@
       "consumption_mode": "realtime",
       "realtime_signal_allowed": true,
       "name": "昭衍新药",
-      "price": 39.97,
-      "time": "2026-12-03 10:58:22",
+      "price": 40.25,
+      "time": "2026-12-03 11:01:02",
       "formal": {
         "segment_direction": "up",
         "confidence": 58,
-        "center_distance_pct": 1.4,
+        "center_distance_pct": 2.11,
         "center_is_remote": false
       },
       "tactical": {
-        "bias": "向上",
-        "confidence": 68
+        "bias": "向下",
+        "confidence": 37
       },
       "momentum": {
-        "confidence": 48,
+        "confidence": 53,
         "m5_state": "空头",
         "m5_signal": "无新交叉",
         "m5_momentum": "绿柱减弱",
         "m15_state": "多头",
         "m15_signal": "无新交叉",
-        "m15_momentum": "红柱减弱"
+        "m15_momentum": "红柱增强"
       },
       "data_quality": {
         "valid": true,
         "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
+        "m1_last": "2026-12-03 11:01",
         "m1_source": "tdx2026",
         "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
+        "m5_last": "2026-12-03 11:00",
         "m5_source": "tdx2026",
         "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
+        "m15_last": "2026-12-03 11:00",
         "m15_source": "tdx2026",
         "errors": []
       },
       "decision": {
-        "grade": "🔴 暂不参与",
+        "grade": "🔴 放弃/等待",
         "trade_type": "不参与",
-        "composite": 58,
+        "composite": 47,
         "warnings": [],
-        "veto": []
+        "veto": [
+          "1m与5m同时向下"
+        ]
       },
       "levels": {
-        "trigger1": 40.01,
-        "trigger2": 40.19,
-        "support1": 39.77,
-        "support2": 39.71
+        "trigger1": 40.26,
+        "trigger2": 40.31,
+        "support1": 40.03,
+        "support2": 39.92
       },
       "final_bar": false
     },
@@ -631,12 +636,12 @@
       "consumption_mode": "realtime",
       "realtime_signal_allowed": true,
       "name": "百奥赛图",
-      "price": 67.9,
-      "time": "2026-12-03 10:58:24",
+      "price": 67.89,
+      "time": "2026-12-03 11:01:04",
       "formal": {
         "segment_direction": "up",
         "confidence": 58,
-        "center_distance_pct": 1.84,
+        "center_distance_pct": 1.83,
         "center_is_remote": false
       },
       "tactical": {
@@ -644,10 +649,10 @@
         "confidence": 37
       },
       "momentum": {
-        "confidence": 48,
+        "confidence": 37,
         "m5_state": "空头",
         "m5_signal": "无新交叉",
-        "m5_momentum": "绿柱减弱",
+        "m5_momentum": "绿柱增强",
         "m15_state": "多头",
         "m15_signal": "无新交叉",
         "m15_momentum": "红柱减弱"
@@ -655,20 +660,20 @@
       "data_quality": {
         "valid": true,
         "m1_count": 2399,
-        "m1_last": "2026-12-03 10:58",
+        "m1_last": "2026-12-03 11:01",
         "m1_source": "tdx2026",
         "m5_count": 799,
-        "m5_last": "2026-12-03 10:55",
+        "m5_last": "2026-12-03 11:00",
         "m5_source": "tdx2026",
         "m15_count": 799,
-        "m15_last": "2026-12-03 10:45",
+        "m15_last": "2026-12-03 11:00",
         "m15_source": "tdx2026",
         "errors": []
       },
       "decision": {
         "grade": "🔴 放弃/等待",
         "trade_type": "不参与",
-        "composite": 45,
+        "composite": 40,
         "warnings": [],
         "veto": [
           "1m与5m同时向下"
@@ -677,13 +682,13 @@
       "levels": {
         "trigger1": 68.0,
         "trigger2": 68.21,
-        "support1": 67.8,
-        "support2": 67.5
+        "support1": 67.86,
+        "support2": 67.8
       },
       "final_bar": false
     }
   ],
-  "scan_started_at": "2026-12-03 10:58:02",
-  "scan_duration_seconds": 21.530906,
-  "data_as_of": "2026-12-03 10:58"
+  "scan_started_at": "2026-12-03 11:00:45",
+  "scan_duration_seconds": 18.070554,
+  "data_as_of": "2026-12-03 11:00"
 }
