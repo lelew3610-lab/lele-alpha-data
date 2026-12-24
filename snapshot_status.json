@@ -1,12 +1,12 @@
 {
   "system": "Lele Alpha",
-  "snapshot_sha256": "e8694a349689e09ec069c06f9bd21874806d0afe1de67a3641b51e8b6a547535",
+  "snapshot_sha256": null,
   "consumption_mode": "realtime",
-  "realtime_signal_allowed": true,
-  "data_as_of": "2026-12-24 10:33",
-  "status": "valid",
-  "checked_at": "2026-12-24 10:33:50",
-  "source_generated_at": "2026-12-24 10:33:43",
+  "realtime_signal_allowed": false,
+  "data_as_of": "2026-12-24 10:36",
+  "status": "invalid",
+  "checked_at": "2026-12-24 10:39:26",
+  "source_generated_at": "2026-12-24 10:37:12",
   "stock_count": 12,
   "stocks_length": 12,
   "expected_stock_count": 12,
@@ -17,7 +17,9 @@
   "snapshot_type": "intraday",
   "is_final_close": false,
   "final_bar_count": 0,
-  "errors": [],
-  "snapshot_publish_allowed": true,
-  "meaning": "LELE INTRADAY SNAPSHOT VALID"
+  "errors": [
+    "stock 0: m1: stale bar"
+  ],
+  "snapshot_publish_allowed": false,
+  "meaning": "LELE SNAPSHOT INVALID - DO NOT TREAT AS CURRENT STRUCTURE"
 }
